@@ -23,12 +23,28 @@ El esquema incluye un módulo XIAO ESP32-S3, un MOSFET IRLZ44N, conectores, resi
 - Alejandro Rebolledo
 - Carlos Roman
 
-## Licencia
 
-Copyright (c) Alejandro Rebolledo y Carlos Roman.
+## Licenciamiento propuesto — en revisión
 
-Los archivos de diseño de este proyecto (`V1.sch` y `V1.brd`) y su documentación se distribuyen bajo la **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)**.
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
 
-SPDX-License-Identifier: CERN-OHL-S-2.0
+El archivo [`LICENSE`](LICENSE) existente (CERN-OHL-S-2.0) no se modifica y sigue
+vigente mientras la revisión no concluya.
 
-Consulta los términos completos en [LICENSE](LICENSE). Los avisos y licencias de componentes o bibliotecas de terceros conservan su vigencia.
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
+
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
